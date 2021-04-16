@@ -21,7 +21,7 @@ class GithubAPI()
 API for interfacing with a singular repo
 
 <a name="snake_charmer.github_api.GithubAPI.setup_labels"></a>
-#### setup\_labels
+### setup\_labels
 
 ```python
  | setup_labels() -> bool
@@ -35,7 +35,7 @@ interface with this action
 - `bool` - True if a label was added, false otherwise
 
 <a name="snake_charmer.github_api.GithubAPI.load_setup_py_file"></a>
-#### load\_setup\_py\_file
+### load\_setup\_py\_file
 
 ```python
  | load_setup_py_file(pr_ref: str)
@@ -50,7 +50,7 @@ repo
   setup.py file from
 
 <a name="snake_charmer.github_api.GithubAPI.update_setup_py_file"></a>
-#### update\_setup\_py\_file
+### update\_setup\_py\_file
 
 ```python
  | update_setup_py_file(version_type: VersionType, increment: bool = True)
@@ -66,7 +66,7 @@ Updates the setup.py file currently loaded
   true, decreases otherwise
 
 <a name="snake_charmer.github_api.GithubAPI.push_setup_py_file"></a>
-#### push\_setup\_py\_file
+### push\_setup\_py\_file
 
 ```python
  | push_setup_py_file(number: int)
@@ -80,7 +80,7 @@ to a given pull request
 - `number` _int_ - the number of the pull request being pushed to
 
 <a name="snake_charmer.github_api.GithubAPI.create_release"></a>
-#### create\_release
+### create\_release
 
 ```python
  | create_release(ref: str, is_beta: bool = False, is_alpha: bool = False)

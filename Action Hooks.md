@@ -21,7 +21,7 @@ Object to manage the different operations
 of this program
 
 <a name="snake_charmer.api.API.on_pull_request_opened"></a>
-#### on\_pull\_request\_opened
+### on\_pull\_request\_opened
 
 ```python
  | @staticmethod
@@ -39,7 +39,7 @@ This is triggered by the action
   github API
 
 <a name="snake_charmer.api.API.on_pull_request_labeled"></a>
-#### on\_pull\_request\_labeled
+### on\_pull\_request\_labeled
 
 ```python
  | @staticmethod
@@ -58,7 +58,7 @@ added
 - `label` _Label_ - the label that was added to the pull request
 
 <a name="snake_charmer.api.API.on_pull_request_unlabeled"></a>
-#### on\_pull\_request\_unlabeled
+### on\_pull\_request\_unlabeled
 
 ```python
  | @staticmethod
@@ -77,11 +77,11 @@ removed
 - `label` _Label_ - the label that was removed to the pull request
 
 <a name="snake_charmer.api.API.on_pull_request_merged"></a>
-#### on\_pull\_request\_merged
+### on\_pull\_request\_merged
 
 ```python
  | @staticmethod
- | on_pull_request_merged(github_api: GithubAPI, pull_request: PullRequest)
+ | on_pull_request_merged(github_api: GithubAPI, pull_request: PullRequest, token: str)
 ```
 
 Function that runs when a pull request is merged
